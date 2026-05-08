@@ -117,6 +117,7 @@ CREATE TABLE geo_position (
 );
 ```
 
+<img width="1334" height="594" alt="image" src="https://github.com/user-attachments/assets/42a48241-edff-4a40-a390-d5bdda65f2ad" />
 
 ### Table description
 
@@ -178,6 +179,7 @@ Expected response:
     }
 }
 ```
+<img width="937" height="900" alt="WhatsApp Image 2026-05-07 at 23 03 57 (1)" src="https://github.com/user-attachments/assets/c785a07d-97e7-494c-a1b6-b199a7b1e3d9" />
 
 ---
 
@@ -226,6 +228,7 @@ private static final String SERVER_URL =
 
 > A demonstration video is available below showing the full application workflow, from GPS capture to database insertion.
 
+[tp11dev.webm](https://github.com/user-attachments/assets/b1c85751-5c33-4916-962b-3da3ec163900)
 
 
 ---
